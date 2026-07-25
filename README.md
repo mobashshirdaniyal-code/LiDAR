@@ -7,6 +7,7 @@ LiDAR is a LIGHT RADAR where green light remains on when the path is clear and g
     <li>Ultrasonic Sensor</li>
     <li>Servo Motor</li>
     <li>LEDs</li>
+    <li>1 k-ohm Resistor</li>
     <li>Jumper Wires (Male to Male & Male to Female)</li>
     <li>Breadboard (for testing or to make prototype)</li>
     <li>Power Source</li>
