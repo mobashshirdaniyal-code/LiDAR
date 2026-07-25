@@ -3,13 +3,13 @@ LiDAR is a LIGHT RADAR where green light remains on when the path is clear and g
 
 ## COMPONENTS REQUIRED
 <ol type="1">
-    <li>ARDUINO UNO</li>
-    <li>ULTRASONIC SENSOR</li>
-    <li>SERVO MOTOR</li>
+    <li>Arduino Uno</li>
+    <li>Ultrasonic Sensor</li>
+    <li>Servo Motor</li>
     <li>LEDs</li>
-    <li>JUMPER WIRES</li>
-    <li>BREADBOARD (for testing or to make prototype)</li>
-    <li>POWER SOURCE</li>
+    <li>Jumper Wires (Male to Male & Male to Female)</li>
+    <li>Breadboard (for testing or to make prototype)</li>
+    <li>Power Source</li>
 </ol>
 
 ## SCHEMATIC / CIRCUIT DIAGRAM
