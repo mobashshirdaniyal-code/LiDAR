@@ -15,3 +15,7 @@ LiDAR is a LIGHT RADAR where green light remains on when the path is clear and g
 
 ## SCHEMATIC / CIRCUIT DIAGRAM
 <img src="LIDAR SCHEMATIC.png" alt="SCHEMATIC" width="300px">
+
+## GET IN TOUCH
+This is my YouTube channel link :
+https://www.youtube.com/@RADIATION-3OI
